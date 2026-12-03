@@ -18,13 +18,26 @@ This project is a lightweight authentication server that provides an opinionated
 | **Source** | [https://github.com/lldap/lldap](https://github.com/lldap/lldap) |
 | **Website** | [https://github.com/lldap/lldap](https://github.com/lldap/lldap) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `pkg` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-| `latest` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+## First start
+The first start writes `/config/lldap_config.toml` with its own random
+JWT secret, key seed and admin password, and logs the admin login once:
+`[lldap] Admin login: admin / <password>`. Change the password in the web UI.
+
+To choose them yourself instead, set any of these before the first start
+(the JWT secret and the password can also be read from a file:
+`LLDAP_JWT_SECRET_FILE`, `LLDAP_LDAP_USER_PASS_FILE`):
+```yaml
+services:
+  lldap:
+    environment:
+      - LLDAP_LDAP_USER_EMAIL=admin@example.com
+      - LLDAP_LDAP_USER_PASS=very_secure_password
+      - LLDAP_JWT_SECRET=<random>
+      - LLDAP_KEY_SEED=<random>
+```
 
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -111,6 +124,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **lldap** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install lldap
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -157,24 +178,11 @@ Open `http://<server>:17170` from another machine (the server's own browser can'
 | `17170` | TCP | Web UI |
 | `3890` | TCP | LDAP |
 
-## First start
-The first start writes `/config/lldap_config.toml` with its own random
-JWT secret, key seed and admin password, and logs the admin login once:
-`[lldap] Admin login: admin / <password>`. Change the password in the web UI.
-
-To choose them yourself instead, set any of these before the first start
-(the JWT secret and the password can also be read from a file:
-`LLDAP_JWT_SECRET_FILE`, `LLDAP_LDAP_USER_PASS_FILE`):
-```yaml
-services:
-  lldap:
-    environment:
-      - LLDAP_LDAP_USER_EMAIL=admin@example.com
-      - LLDAP_LDAP_USER_PASS=very_secure_password
-      - LLDAP_JWT_SECRET=<random>
-      - LLDAP_KEY_SEED=<random>
-```
-
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `pkg` | **Upstream Binary**. Built from official release. | Most users — recommended. |
+| `latest` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
