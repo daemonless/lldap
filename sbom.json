@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T09:52:43Z",
+  "generated": "2026-12-15T19:55:18Z",
   "image": "lldap",
   "tags": {
     "pkg": {
       "app_version": "0.6.3_3",
       "arch": "amd64",
-      "generated": "2026-12-03T09:52:13Z",
+      "generated": "2026-12-15T19:54:34Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -266,7 +266,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -288,7 +288,7 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -336,9 +336,9 @@
       }
     },
     "pkg-latest": {
-      "app_version": "0.6.3_4",
+      "app_version": "0.6.4",
       "arch": "amd64",
-      "generated": "2026-12-03T09:51:33Z",
+      "generated": "2026-12-15T19:53:35Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -585,7 +585,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -599,7 +599,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -614,14 +614,14 @@
               "GPLv3"
             ],
             "name": "lldap",
-            "version": "0.6.3_4"
+            "version": "0.6.4"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -643,7 +643,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [],
