@@ -3,6 +3,17 @@
 
 echo "[INFO] Starting lldap..."
 
+# Default bind host to 0.0.0.0 on FreeBSD unless configured in TOML or env;
+# lldap 0.6.4 switched upstream default to ::, which is IPv6-only with v6only=1.
+if [ -f /config/lldap_config.toml ]; then
+    if ! grep -Eq '^[[:space:]]*http_host[[:space:]]*=' /config/lldap_config.toml; then
+        export LLDAP_HTTP_HOST="${LLDAP_HTTP_HOST:-0.0.0.0}"
+    fi
+    if ! grep -Eq '^[[:space:]]*ldap_host[[:space:]]*=' /config/lldap_config.toml; then
+        export LLDAP_LDAP_HOST="${LLDAP_LDAP_HOST:-0.0.0.0}"
+    fi
+fi
+
 # Standard start command for lldap
 exec 2>&1
 cd /app
