@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T19:55:18Z",
+  "generated": "2026-12-18T15:32:35Z",
   "image": "lldap",
   "tags": {
     "pkg": {
@@ -336,9 +336,9 @@
       }
     },
     "pkg-latest": {
-      "app_version": "0.6.4",
+      "app_version": "0.6.4_1",
       "arch": "amd64",
-      "generated": "2026-12-15T19:53:35Z",
+      "generated": "2026-12-18T15:31:44Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -614,7 +614,7 @@
               "GPLv3"
             ],
             "name": "lldap",
-            "version": "0.6.4"
+            "version": "0.6.4_1"
           },
           {
             "licenses": [
