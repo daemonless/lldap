@@ -184,7 +184,7 @@ Open `http://<server>:17170` from another machine (the server's own browser can'
 | `pkg` | **Upstream Binary**. Built from official release. | Most users — recommended. |
 | `latest` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
-**Architectures:** amd64
+**Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
 **Base:** FreeBSD 15
 
