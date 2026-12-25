@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-24T10:34:30Z",
+  "generated": "2026-12-25T11:23:07Z",
   "image": "lldap",
   "tags": {
     "pkg-aarch64": {
       "app_version": "0.6.3_3",
       "arch": "aarch64",
-      "generated": "2026-12-24T10:32:43Z",
+      "generated": "2026-12-25T11:21:18Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -336,9 +336,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "0.6.4",
+      "app_version": "0.6.4_1",
       "arch": "aarch64",
-      "generated": "2026-12-24T10:32:48Z",
+      "generated": "2026-12-25T11:21:23Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -614,7 +614,7 @@
               "GPLv3"
             ],
             "name": "lldap",
-            "version": "0.6.4"
+            "version": "0.6.4_1"
           },
           {
             "licenses": [
